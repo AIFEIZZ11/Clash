@@ -130,6 +130,13 @@ func ParseProxy(mapping map[string]any, options ...ProxyOption) (C.Proxy, error)
 			break
 		}
 		proxy, err = outbound.NewGostRelay(*relayOption)
+	case "sntp-eclipse":
+		sntpOption := &outbound.SntpEclipseOption{BasicOption: basicOption}
+		err = decoder.Decode(mapping, sntpOption)
+		if err != nil {
+			break
+		}
+		proxy, err = outbound.NewSntpEclipse(*sntpOption)
 	case "direct":
 		directOption := &outbound.DirectOption{BasicOption: basicOption}
 		err = decoder.Decode(mapping, directOption)

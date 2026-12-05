@@ -106,6 +106,7 @@ func fieldProxyTypes() []fieldTypeEntry {
 		{"hysteria", outbound.HysteriaOption{}}, {"hysteria2", outbound.Hysteria2Option{}},
 		{"wireguard", outbound.WireGuardOption{}}, {"tuic", outbound.TuicOption{}},
 		{"shadowquic", outbound.ShadowQuicOption{}}, {"gost-relay", outbound.GostRelayOption{}},
+		{"sntp-eclipse", outbound.SntpEclipseOption{}},
 		{"direct", outbound.DirectOption{}}, {"dns", outbound.DnsOption{}},
 		{"reject", outbound.RejectOption{}}, {"rematch", outbound.RematchOption{}},
 		{"ssh", outbound.SshOption{}}, {"mieru", outbound.MieruOption{}},
